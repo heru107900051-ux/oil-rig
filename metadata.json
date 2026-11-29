@@ -1,0 +1,6 @@
+{
+  "name": "OilRP AI Clicker Studio",
+  "description": "Interactive computer-vision simulator, HSV coordinate calibrator, and Android Accessibility project builder for OilRP AI Clicker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
